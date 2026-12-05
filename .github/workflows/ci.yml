@@ -1,0 +1,31 @@
+name: QD Vol. VI Lean 4.36.0 CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+env:
+  GIT_DEFAULT_HASH: sha256
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install elan and Lean 4.36.0 toolchain
+        run: |
+          curl -sSfL https://elan.lean-lang.org/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
+
+      - name: Build Lean targets and run fail-closed axiom audit
+        run: |
+          lake build
+          lake exe qd_vol6_audit
+          python3 -c "import json; m=json.load(open('generated/proof-manifest.json')); assert m['status']=='PASS' and m['totalTheorems']>0 and m['kernelOnly']==m['totalTheorems'] and m['satCert']==0 and m['sorryCount']==0 and m['otherAxioms']==0; print('VERIFIED', m['kernelOnly'], '/', m['totalTheorems'], 'KERNEL_ONLY')"

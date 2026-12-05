@@ -1,0 +1,25 @@
+{
+  "title": "Quantum Dilaton Special Series Vol. VI - Lean 4.36.0 Formal Verification Archive",
+  "description": "Mathlib-free Lean 4.36.0 / Lake 5.0.0 standalone formal verification archive for Quantum Dilaton Special Series - Volume VI (Two-Loop Asymptotic Freedom, Wilson-Loop Diagnostics, and Soft-Wall AdS/QCD Spectroscopy of the SU(3) Deconfinement Crossover).",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ghulam-e-Shah-e-Unmani, Arya Arunachala Ananda",
+      "affiliation": "BhutaDamaraSena R&D Labs, Aghora Abraham Global LLC, Albuquerque, NM, USA"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24852272",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24857356",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4.36.0 archive, please cite it below."
+title: "Quantum Dilaton Special Series Vol. VI - Lean 4.36.0 Formal Verification Archive"
+version: 1.0.0
+date-released: 2026-12-05
+license: CC-BY-4.0
+authors:
+  - family-names: "Ghulam-e-Shah-e-Unmani"
+    given-names: "Arya Arunachala Ananda"
+    affiliation: "BhutaDamaraSena R&D Labs, Aghora Abraham Global LLC"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24852272
+    description: "Preprint Monograph DOI (QD Special Vol. VI)"
+  - type: doi
+    value: 10.5281/zenodo.24857356
+    description: "Companion Software DOI (QD Special Vol. VI)"
